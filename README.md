@@ -2,6 +2,9 @@
 
 This project provides an interactive Streamlit application for solving a Capacitated Plant Location Problem (CPLM). It determines optimal plant locations and production flows to minimize overall supply chain costs, while meeting demand and capacity constraints. Additionally, the application performs demand uncertainty simulations to evaluate supply chain robustness.
 
+## LIVE DEPLOYED at: 
+https://krishnactive-capacitated-plant-location-simulation-a-app-3urbgn.streamlit.app/
+
 ## Overview
 
 The application integrates linear programming, data visualization, and scenario simulation to help users understand the behavior of a supply chain network. It supports:
